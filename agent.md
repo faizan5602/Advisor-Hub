@@ -5,6 +5,8 @@ System. Read the relevant documentation before making changes. Follow
 the existing project structure and avoid introducing unnecessary
 complexity.
 
+
+
 ## 1. Project goals
 
 Build a secure, responsive portal for three roles: - **Admin:** manage
