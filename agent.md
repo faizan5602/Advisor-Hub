@@ -7,7 +7,7 @@ complexity.
 
 
 
-## 1. Project goals
+## 1. Project goals:
 
 Build a secure, responsive portal for three roles: - **Admin:** manage
 students, advisors, groups, academic sessions, official deadlines,
